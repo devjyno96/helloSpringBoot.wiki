@@ -21,17 +21,21 @@
    2) Get
 
    ![3-1](https://user-images.githubusercontent.com/16772440/85835650-642d6a80-b7d0-11ea-8235-ef7035874d90.PNG)
+
    ![3-2](https://user-images.githubusercontent.com/16772440/85835654-64c60100-b7d0-11ea-80ae-810f12149cb2.PNG)
+
    ![3-3](https://user-images.githubusercontent.com/16772440/85835656-655e9780-b7d0-11ea-8aca-3d48e367e28f.PNG)
 
    3) UPDATE
 
    ![3-4](https://user-images.githubusercontent.com/16772440/85835660-65f72e00-b7d0-11ea-9791-da3c8e20626d.PNG)
+
    ![3-4-1](https://user-images.githubusercontent.com/16772440/85835662-65f72e00-b7d0-11ea-93f2-f0c0371e48f3.PNG)
 
    4) DELETE
 
    ![4](https://user-images.githubusercontent.com/16772440/85835665-668fc480-b7d0-11ea-9cf6-e2d2ae9460ff.PNG)
+
    ![4-1](https://user-images.githubusercontent.com/16772440/85835667-67285b00-b7d0-11ea-90c2-d17ff98ae331.PNG)
 
    
